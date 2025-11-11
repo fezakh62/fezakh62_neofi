@@ -1,0 +1,42 @@
+$green: #9DFF3A;
+$gray-1: #999999;
+$gray-2: #4D4D4D;
+$gray-3: #2E2E2E;
+$gray-4: #0F0F0F;
+$white-1: #E5E5E5;
+
+// Токены
+$radius: 12px;
+$border: 1px solid #1f1f1f;
+
+:root {
+  --green: #{$green};
+  --gray-1: #{$gray-1};
+  --gray-2: #{$gray-2};
+  --gray-3: #{$gray-3};
+  --gray-4: #{$gray-4};
+  --white-1: #{$white-1};
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding: 0 20px;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  border-radius: 999px;
+  transition: all .2s ease;
+
+  &--primary { background: $green; color: #000; }
+  &--ghost { color: $white-1; border: 1px solid #343434; background: rgba(255,255,255,0.04); }
+}
+
+.card {
+  background: #111;
+  border: $border;
+  border-radius: $radius;
+}
+
